@@ -1,15 +1,19 @@
 import React, { useEffect, useState } from "react";
 
 import bg from "../../assets/bg.mp4";
-import bmkg from "../../assets/bmkg.jpg";
-import hidrologi from "../../assets/E_HIDROLOGI.png";
+import informasi from "../../assets/informasip.jpg";
 import logo from "../../assets/logo.png";
-import news from "../../assets/logoportal.png";
-import simadu from "../../assets/LOGO SIMADU.png";
-import informasi from "../../assets/informasip.jpeg";
 import { useNavigate } from "react-router-dom";
-import visitingPoint from "../../assets/VISITING_POINT.png";
-import wrdc from "../../assets/WRDC.png";
+
+// import bmkg from "../../assets/bmkg.jpg";
+// import hidrologi from "../../assets/E_HIDROLOGI.png";
+
+
+// import news from "../../assets/logoportal.png";
+// import simadu from "../../assets/LOGO SIMADU.png";
+
+// import visitingPoint from "../../assets/VISITING_POINT.png";
+// import wrdc from "../../assets/WRDC.png";
 
 const Dashboard: React.FC = () => {
   const navigate = useNavigate();
@@ -48,14 +52,14 @@ const Dashboard: React.FC = () => {
       <div className="relative z-10 flex flex-col items-center gap-4">
         <img src={logo} className="shadow-md rounded-md w-36" />
         <h1 className="text-white font-bold text-5xl mb-20 text-center flex flex-col gap-2">
-          <span>PUSDATERA-S8</span>
-          <span>PUSAT DATA INFORMASI TERPADU SUMATERA VIII</span>
+          <span>SMA PLUS NEGERI 17 PALEMBANG</span>
+          <span>MATERI PEMBELAJARAN GEOGRAFI</span>
           <span className="italic text-3xl">
-            "Mewujudkan Pelayanan Prima Melalui Integrasi Digital"
+            "Menyalurkan Pembelajaran Melalui Integrasi Digital"
           </span>
         </h1>
         <div className="flex flex-row gap-9">
-          <div
+          {/* <div
             className="flex flex-col items-center gap-1"
             onClick={() => {
               window.location.href = "https://pdsda.sda.pu.go.id/";
@@ -137,7 +141,7 @@ const Dashboard: React.FC = () => {
           <div
             className="flex flex-col items-center gap-1"
             onClick={() => {
-              window.location.href = "https://bbwssumatera8.com";
+              window.location.href = "https://sda.pu.go.id/balai/bbwssumatera8";
             }}
           >
             <img
@@ -147,7 +151,7 @@ const Dashboard: React.FC = () => {
             <span className="text-white font-semibold w-16 text-center text-xs">
               Website BBWS Sumatera VIII
             </span>
-          </div>
+          </div> */}
           <div
             className="flex flex-col items-center gap-1"
             onClick={() => navigate("/informasi-publik")}
@@ -157,7 +161,7 @@ const Dashboard: React.FC = () => {
               className="shadow-md rounded-md w-16 cursor-pointer"
             />
             <span className="text-white font-semibold w-16 text-center text-xs">
-              Informasi Publik
+            Materi Geografi
             </span>
           </div>
         </div>

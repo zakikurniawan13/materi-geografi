@@ -19,7 +19,7 @@ const LayoutUser = () => {
         shadow="shadow-lg"
         maxWidth="w-full"
         logoIcon={<img src={logo} className="w-8 shadow-sm rounded-sm" />}
-        logoText="Direktorat Jendral Sumber Daya Air"
+        // logoText="Direktorat Jendral Sumber Daya Air"
         linksPosition="center"
       />
       <div className="flex-grow">

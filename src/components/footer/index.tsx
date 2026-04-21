@@ -10,7 +10,7 @@ const Footer: React.FC = () => {
       title: "Dikelola Oleh",
       items: [
         {
-          content: <p className="w-96">UNIT SISDA BBWS SUMATERA VIII</p>,
+          content: <p className="w-96">Sma Plus Negeri 17 Palembang</p>,
         },
       ],
     },
@@ -23,12 +23,11 @@ const Footer: React.FC = () => {
         {
           content: (
             <p className="w-72">
-              Jl. Soekarno Hatta No.869, Talang Klp., Kec. Alang-Alang Lebar,
-              Kota Palembang, Sumatera Selatan 30153
+              Jl. Mayor Zurbi Bustan, Lebong Siarang Palembang
             </p>
           ),
         },
-        { content: <p>Phone: {`(0711) 414019`}</p> },
+        { content: <p>Phone: {`(0882) 94873406`}</p> },
       ],
     },
     {
@@ -46,8 +45,7 @@ const Footer: React.FC = () => {
         {
           content: (
             <div>
-              Copyright 2024, Kementerian Pekerjaan Umum
-              Republik Indonesia
+              Copyright 2026 Sma Plus Negeri 17 Palembang
             </div>
           ),
         },
